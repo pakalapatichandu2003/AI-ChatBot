@@ -2,7 +2,7 @@ import streamlit as st
 from openai import OpenAI
 
 # ✅ Direct key version (quick test)
-client = OpenAI(api_key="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")
+client = OpenAI(api_key="........")
 
 st.title("💬 AI Chatbot")
 
