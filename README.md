@@ -58,4 +58,4 @@ Start the Application
 Python:
 
 Bash
-python Interface.py
+python main.py
